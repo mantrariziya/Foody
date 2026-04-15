@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# SCSS compiled output (keep source, ignore compiled if generated)
+# css/bootstrap.min.css is kept (vendored)
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (if any tooling added later)
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+build/
+out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Qodo AI
+.qodo/
